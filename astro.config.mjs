@@ -247,6 +247,23 @@ export default defineConfig({
             },
           ],
         },
+        {
+          label: "Bonanza",
+          items: [
+            {
+              label: "Overview",
+              link: "/bitaxebonanza/about",
+            },
+            {
+              label: "Display",
+              link: "/bitaxebonanza/display",
+            },
+            {
+              label: "Bridge Firmware",
+              link: "/bitaxebonanza/bridge",
+            },
+          ],
+        },
       ],
       customCss: ["./src/tailwind.css"],
       components: {
