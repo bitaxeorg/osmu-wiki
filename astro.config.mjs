@@ -75,6 +75,10 @@ export default defineConfig({
               link: "/bitaxe/801",
             },
             {
+              label: "1102 / Proto",
+              link: "/bitaxe/1102",
+            },
+            {
               label: "1300 / Gamma Hex",
               link: "/bitaxe/1300",
             },
@@ -292,15 +296,6 @@ export default defineConfig({
             {
               label: "Overview",
               link: "/birds/about",
-            },
-          ],
-        },
-        {
-          label: "Proto",
-          items: [
-            {
-              label: "Overview",
-              link: "/bitaxeproto/about",
             },
           ],
         },
