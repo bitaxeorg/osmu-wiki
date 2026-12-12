@@ -75,6 +75,22 @@ export default defineConfig({
               link: "/bitaxe/801",
             },
             {
+              label: "1102 / Proto",
+              link: "/bitaxe/1102",
+            },
+            {
+              label: "1200 / Naja Duo",
+              link: "/bitaxe/1200",
+            },
+            {
+              label: "1200x / Naja",
+              link: "/bitaxe/1200x",
+            },
+            {
+              label: "1300 / Gamma Hex",
+              link: "/bitaxe/1300",
+            },
+            {
               label: "API",
               link: "/bitaxe/api",
             },
@@ -244,6 +260,101 @@ export default defineConfig({
             {
               label: "FAQ",
               link: "/tips/faq",
+            },
+          ],
+        },
+        {
+          label: "Bonanza",
+          items: [
+            {
+              label: "Overview",
+              link: "/bitaxebonanza/about",
+            },
+            {
+              label: "Display",
+              link: "/bitaxebonanza/display",
+            },
+            {
+              label: "Bridge Firmware",
+              link: "/bitaxebonanza/bridge",
+            },
+          ],
+        },
+        {
+          label: "Ava",
+          items: [
+            {
+              label: "Overview",
+              link: "/ava/about",
+            },
+          ],
+        },
+        {
+          label: "BIRDS",
+          items: [
+            {
+              label: "Overview",
+              link: "/birds/about",
+            },
+          ],
+        },
+        {
+          label: "Turbo Touch",
+          items: [
+            {
+              label: "Overview",
+              link: "/turbotouch/about",
+            },
+          ],
+        },
+        {
+          label: "ESP-Miner-rs",
+          items: [
+            {
+              label: "Overview",
+              link: "/esp-miner-rs/about",
+            },
+            {
+              label: "Build & Flash",
+              link: "/esp-miner-rs/build",
+            },
+          ],
+        },
+        {
+          label: "Firmware & Tools",
+          items: [
+            {
+              label: "Bitaxe Emulator",
+              link: "/bitaxe-emu-rs/about",
+            },
+            {
+              label: "bitaxe-raw",
+              link: "/bitaxe-raw/about",
+            },
+            {
+              label: "GT-Touch Firmware",
+              link: "/bap-gt-touch/about",
+            },
+            {
+              label: "Web Flasher",
+              link: "/bitaxe-web-flasher/about",
+            },
+            {
+              label: "Flashing Guide",
+              link: "/bitaxe-web-flasher/flashing",
+            },
+          ],
+        },
+        {
+          label: "Community",
+          items: [
+            {
+              label: "Verified Sellers & Manufacturers",
+              link: "/legitlist/about",
+            },
+            {
+              label: "Miner Directory",
+              link: "/open-source-miners/about",
             },
           ],
         },

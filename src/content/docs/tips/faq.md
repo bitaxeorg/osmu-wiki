@@ -45,6 +45,16 @@ Voltage Regulator: Below 90°C<br>
 </details>
 
 <details>
+<summary>Where can I buy Bitaxe hardware safely?</summary>
+<p>
+  The community keeps public, community-reviewed lists of trusted sellers and manufacturers:<br>
+  • Vendor list: https://github.com/bitaxeorg/legitlist<br>
+  • Manufacturer list: https://github.com/bitaxeorg/legitmflist<br>
+  There are no paid placements — listings are reviewed in the open, and you can report suspicious vendors through the repos. See our <a href="/legitlist/about">Verified Sellers & Manufacturers</a> page for details.
+</p>
+</details>
+
+<details>
 <summary>Where can I find more information or support?</summary>
 <p>
   Visit the discord: https://discord.gg/osmu

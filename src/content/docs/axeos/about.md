@@ -8,3 +8,7 @@ AxeOS is the software that powers every [BitAxe](/bitaxe/about) so far. It instr
 This firmware is designed to run on a BitAxe v2+
 
 ![Web UI of AxeOS](./axeos-web-ui.png)
+
+## Prefer Rust?
+
+AxeOS is written in C. [ESP-Miner-rs](/esp-miner-rs/about) is a `#[no_std]` Rust rewrite of the Bitaxe firmware for the ESP32-S3, built on esp-hal and embassy. It follows AxeOS's web interface and JSON API and shares its settings in the NVS partition, so switching between both firmwares keeps your WiFi, pools and tuning.
