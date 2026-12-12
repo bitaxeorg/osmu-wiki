@@ -363,6 +363,10 @@ export default defineConfig({
               label: "Verified Sellers & Manufacturers",
               link: "/legitlist/about",
             },
+            {
+              label: "Miner Directory",
+              link: "/open-source-miners/about",
+            },
           ],
         },
       ],
