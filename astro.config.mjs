@@ -356,6 +356,15 @@ export default defineConfig({
             },
           ],
         },
+        {
+          label: "Community",
+          items: [
+            {
+              label: "Verified Sellers & Manufacturers",
+              link: "/legitlist/about",
+            },
+          ],
+        },
       ],
       customCss: ["./src/tailwind.css"],
       components: {
