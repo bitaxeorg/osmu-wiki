@@ -79,6 +79,14 @@ export default defineConfig({
               link: "/bitaxe/1102",
             },
             {
+              label: "1200 / Naja Duo",
+              link: "/bitaxe/1200",
+            },
+            {
+              label: "1200x / Naja",
+              link: "/bitaxe/1200x",
+            },
+            {
               label: "1300 / Gamma Hex",
               link: "/bitaxe/1300",
             },
@@ -269,15 +277,6 @@ export default defineConfig({
             {
               label: "Bridge Firmware",
               link: "/bitaxebonanza/bridge",
-            },
-          ],
-        },
-        {
-          label: "Naja",
-          items: [
-            {
-              label: "Overview",
-              link: "/naja/about",
             },
           ],
         },
