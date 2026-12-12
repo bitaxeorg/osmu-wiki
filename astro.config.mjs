@@ -300,6 +300,15 @@ export default defineConfig({
             },
           ],
         },
+        {
+          label: "Proto",
+          items: [
+            {
+              label: "Overview",
+              link: "/bitaxeproto/about",
+            },
+          ],
+        },
       ],
       customCss: ["./src/tailwind.css"],
       components: {
