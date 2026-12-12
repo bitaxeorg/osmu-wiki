@@ -346,6 +346,14 @@ export default defineConfig({
               label: "GT-Touch Firmware",
               link: "/bap-gt-touch/about",
             },
+            {
+              label: "Web Flasher",
+              link: "/bitaxe-web-flasher/about",
+            },
+            {
+              label: "Flashing Guide",
+              link: "/bitaxe-web-flasher/flashing",
+            },
           ],
         },
       ],
