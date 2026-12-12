@@ -75,6 +75,10 @@ export default defineConfig({
               link: "/bitaxe/801",
             },
             {
+              label: "1300 / Gamma Hex",
+              link: "/bitaxe/1300",
+            },
+            {
               label: "API",
               link: "/bitaxe/api",
             },
@@ -279,15 +283,6 @@ export default defineConfig({
             {
               label: "Overview",
               link: "/ava/about",
-            },
-          ],
-        },
-        {
-          label: "Gamma Hex",
-          items: [
-            {
-              label: "Overview",
-              link: "/bitaxegammahex/about",
             },
           ],
         },
