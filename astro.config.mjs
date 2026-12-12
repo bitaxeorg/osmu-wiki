@@ -291,6 +291,15 @@ export default defineConfig({
             },
           ],
         },
+        {
+          label: "BIRDS",
+          items: [
+            {
+              label: "Overview",
+              link: "/birds/about",
+            },
+          ],
+        },
       ],
       customCss: ["./src/tailwind.css"],
       components: {
