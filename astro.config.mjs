@@ -273,6 +273,15 @@ export default defineConfig({
             },
           ],
         },
+        {
+          label: "Ava",
+          items: [
+            {
+              label: "Overview",
+              link: "/ava/about",
+            },
+          ],
+        },
       ],
       customCss: ["./src/tailwind.css"],
       components: {
