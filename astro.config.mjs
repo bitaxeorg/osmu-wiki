@@ -318,6 +318,19 @@ export default defineConfig({
             },
           ],
         },
+        {
+          label: "ESP-Miner-rs",
+          items: [
+            {
+              label: "Overview",
+              link: "/esp-miner-rs/about",
+            },
+            {
+              label: "Build & Flash",
+              link: "/esp-miner-rs/build",
+            },
+          ],
+        },
       ],
       customCss: ["./src/tailwind.css"],
       components: {
