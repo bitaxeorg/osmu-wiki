@@ -282,6 +282,15 @@ export default defineConfig({
             },
           ],
         },
+        {
+          label: "Gamma Hex",
+          items: [
+            {
+              label: "Overview",
+              link: "/bitaxegammahex/about",
+            },
+          ],
+        },
       ],
       customCss: ["./src/tailwind.css"],
       components: {
