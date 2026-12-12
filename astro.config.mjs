@@ -338,6 +338,10 @@ export default defineConfig({
               label: "Bitaxe Emulator",
               link: "/bitaxe-emu-rs/about",
             },
+            {
+              label: "bitaxe-raw",
+              link: "/bitaxe-raw/about",
+            },
           ],
         },
       ],
