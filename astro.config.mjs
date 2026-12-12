@@ -264,6 +264,15 @@ export default defineConfig({
             },
           ],
         },
+        {
+          label: "Naja",
+          items: [
+            {
+              label: "Overview",
+              link: "/naja/about",
+            },
+          ],
+        },
       ],
       customCss: ["./src/tailwind.css"],
       components: {
