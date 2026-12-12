@@ -342,6 +342,10 @@ export default defineConfig({
               label: "bitaxe-raw",
               link: "/bitaxe-raw/about",
             },
+            {
+              label: "GT-Touch Firmware",
+              link: "/bap-gt-touch/about",
+            },
           ],
         },
       ],

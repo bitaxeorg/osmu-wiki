@@ -24,3 +24,8 @@ We're excited to unveil the Bitaxe Accessories Port (BAP), a versatile addition 
 ## How to Get Started with the BAP
 
 Integrating the BAP into your Bitaxe setup is straightforward. Simply connect your accessories to the appropriate pins on the port. Ensure that your devices are compatible with the 5V power supply provided by the BAP. For detailed instructions and diagrams, refer to the Bitaxe documentation available on our [GitHub page](https://github.com/bitaxeorg/bitaxe) and [official website](https://bitaxe.org/).
+
+## Accessories for the BAP
+
+- [Bitaxe GT Touch](/bap-gt-touch/about) — a 4.3" ST7262 LCD with GT911 capacitive touch; its ESP firmware is the first official addon to use the BAP protocol.
+- [Turbo Touch](/turbotouch/about) — an ESP32-S3 touch display accessory designed around the BAP.

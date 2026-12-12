@@ -30,7 +30,7 @@ Turbo Touch is an open hardware project featuring an ESP32-S3 microcontroller dr
    - Review the schematic and PCB layout.
    - Use the files in the `Manufacturing` directory to order PCBs and assemble the board.
 2. **Firmware**
-   - The ESP32-S3 firmware interfaces with the GT911 touch controller and communicates with the Bitaxe host via BAP. See the related [BAP-GT-TOUCH](https://github.com/bitaxeorg/BAP-GT-TOUCH) repository for an ESP32-S3 firmware for a 4.3" ST7262 + GT911 touch display on the BAP.
+   - The ESP32-S3 firmware interfaces with the GT911 touch controller and communicates with the Bitaxe host via BAP. See the [GT-Touch firmware](/bap-gt-touch/about) for an ESP32-S3 firmware for a 4.3" ST7262 + GT911 touch display on the BAP.
 3. **Integration**
    - Connect Turbo Touch to your Bitaxe device using the BAP connector.
    - Power up and test touch functionality.
