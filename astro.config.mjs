@@ -331,6 +331,15 @@ export default defineConfig({
             },
           ],
         },
+        {
+          label: "Firmware & Tools",
+          items: [
+            {
+              label: "Bitaxe Emulator",
+              link: "/bitaxe-emu-rs/about",
+            },
+          ],
+        },
       ],
       customCss: ["./src/tailwind.css"],
       components: {

@@ -53,4 +53,4 @@ Licensed under the GNU General Public License, version 3 or (at your option) any
 
 - [AxeOS](/axeos/about) — the C firmware ESP-Miner-rs is an alternative to
 - [Building & flashing](/esp-miner-rs/build) — toolchain, build and update instructions
-- [bitaxe-emu-rs](https://github.com/bitaxeorg/bitaxe-emu-rs) — a Bitaxe emulator that runs this firmware
+- [bitaxe-emu-rs](/bitaxe-emu-rs/about) — a Bitaxe emulator that runs this firmware
