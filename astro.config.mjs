@@ -309,6 +309,15 @@ export default defineConfig({
             },
           ],
         },
+        {
+          label: "Turbo Touch",
+          items: [
+            {
+              label: "Overview",
+              link: "/turbotouch/about",
+            },
+          ],
+        },
       ],
       customCss: ["./src/tailwind.css"],
       components: {
